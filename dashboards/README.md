@@ -7,7 +7,7 @@ Tableau Public workbook: "CMS Medicare Payment Gap (IMT 600)", by ben.cheng1247 
 
 ## The measure behind every chart
 
-The payment index is a hospital's actual total payments for its Medicare inpatient stays divided by its expected payment: what it would have been paid at the national median payment for each of its DRGs. Total payments are CMS's Average Total Payments times discharges, which include Medicare's payment, the patient's deductible and coinsurance, and any third-party payments. Thus 1.0 means the hospital is paid like the typical hospital for the same mix of stays, and 1.30 means it is paid 30% more. There are 2,493 hospitals in the frame (Maryland excluded, at least 5 DRGs), and the 2,476 with complete factors are used in the models and in every chart below.
+The payment index is a hospital's actual total payments for its Medicare inpatient stays divided by its expected payment: what it would have been paid at the national median payment for each of its DRGs. Total payments are CMS's Average Total Payments times discharges, which include Medicare's payment, the patient's deductible and coinsurance, and any third-party payments. Thus 1.0 means the hospital is paid like the typical hospital for the same mix of stays, and 1.30 means it is paid 30% more. There are 2,493 hospitals in the frame (Maryland excluded, at least 5 DRGs), and the 2,476 with complete factors are used in the models and in every chart below (see the note on the scatter at the end).
 
 The before model explains the log payment index with the hospital's own traits (ownership, region, star rating, urban or rural). The after model adds Medicare's own adjustment factors: wage index, teaching intensity (resident-to-bed ratio) and DSH patient percentage. "Actual vs predicted" is the payment index divided by the after model's prediction, so 1.0 means a hospital is paid exactly what Medicare's adjustments predict.
 
@@ -73,7 +73,7 @@ Why this type: the question is how much each gap changes between two states, bef
 
 ### 7. Spread after Medicare's adjustments (histogram of actual vs predicted)
 
-How to read it: the same kind of histogram as point 1, but of the actual-to-predicted payment index. The gray lines mark P10 (0.8926), the median (0.9799) and P90 (1.1392); their rounded values are in the axis title so the labels do not overlap, so P90/P10 falls to 1.28 from 1.65. The bars are blue to match the "after" color used throughout. R-squared rises from 0.267 to 0.694.
+How to read it: the same kind of histogram as point 1, but of the actual-to-predicted payment index. The gray lines mark P10 (0.8926), the median (0.9799) and P90 (1.1392), so P90/P10 falls to 1.28 from 1.65; their rounded values are in the axis title so the labels do not overlap. The bars are blue to match the "after" color used throughout. R-squared rises from 0.267 to 0.694.
 
 Why this type: using the same chart type as point 1 lets the viewer compare the two distributions directly: the after histogram is visibly narrower. Keeping the form identical means any difference the viewer sees comes from the data, not from a change of chart.
 
